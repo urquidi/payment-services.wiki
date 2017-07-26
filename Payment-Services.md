@@ -12,6 +12,8 @@ ver [Texto EU](https://ec.europa.eu/info/business-economy-euro/banking-and-finan
 
 [EBA EUROPA. Payment Services & Electronic Money](https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money)
 
+[FAQS](http://europa.eu/rapid/press-release_MEMO-15-5793_en.htm?locale=en)
+
 ## Organizaciones internacionales relacionadas.
 [USA](https://www.nacha.org/)
 [EUROPA](http://www.eacha.org/)
