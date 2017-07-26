@@ -10,6 +10,8 @@ In 2015 the EU adopted a new directive on payment services (PSD 2) to improve th
 
 ver [Texto EU](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/consumer-finance-and-payments/payment-services/payment-services_en)
 
+[EBA EUROPA. Payment Services & Electronic Money](https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money)
+
 ## Organizaciones internacionales relacionadas.
 [USA](https://www.nacha.org/)
 [EUROPA](http://www.eacha.org/)
