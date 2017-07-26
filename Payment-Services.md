@@ -18,3 +18,8 @@ ver [Texto EU](https://ec.europa.eu/info/business-economy-euro/banking-and-finan
 
 [ACH](https://www.vericheck.com/developers/)
 
+# Estrategia Tecnológica
+[Vericheck](https://www.vericheck.com/developers/)
+
+
+
